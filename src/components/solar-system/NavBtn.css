@@ -1,0 +1,22 @@
+.nav-btn {
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background: transparent;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 24px;
+	font-family: "Space Mono", monospace;
+	transition: all 0.3s ease;
+	border: 1px solid transparent;
+	color: rgba(255, 255, 255, 0.5);
+}
+
+.nav-btn.active {
+	background: var(--nav-btn-bg);
+	border-color: var(--nav-btn-border);
+	box-shadow: var(--nav-btn-shadow);
+	color: var(--nav-btn-color);
+}

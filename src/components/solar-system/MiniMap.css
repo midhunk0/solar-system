@@ -1,0 +1,63 @@
+/* MiniMap.css */
+
+.mini-map {
+	padding: 16px 18px;
+	border-radius: 22px;
+	background: rgba(4, 12, 28, 0.58);
+	border: 1px solid rgba(126, 170, 255, 0.18);
+	backdrop-filter: blur(18px);
+}
+
+.mini-map-label {
+	color: #8fc5ff;
+	font-family: "Space Mono", monospace;
+	font-size: 10px;
+	letter-spacing: 0.3em;
+	margin-bottom: 12px;
+}
+
+.mini-map-container {
+	position: relative;
+	margin: 0 auto;
+	border-radius: 50%;
+	background: radial-gradient(
+		circle,
+		rgba(255, 191, 71, 0.16) 0,
+		rgba(2, 9, 22, 0.35) 42%,
+		rgba(2, 9, 22, 0.9) 100%
+	);
+	border: 1px solid rgba(137, 182, 255, 0.16);
+	overflow: hidden;
+}
+
+.mini-map-orbit {
+	position: absolute;
+	border-radius: 50%;
+	border: 1px dashed rgba(140, 176, 255, 0.12);
+}
+
+.mini-map-sun {
+	position: absolute;
+	border-radius: 50%;
+	border: 1px solid rgba(255, 255, 255, 0.8);
+	cursor: pointer;
+}
+
+.mini-map-planet {
+	position: absolute;
+	border-radius: 50%;
+	cursor: pointer;
+	border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.mini-map-planet.active {
+	border: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+.mini-map-footer {
+	margin-top: 12px;
+	color: rgba(196, 219, 255, 0.68);
+	font-family: "Space Mono", monospace;
+	font-size: 10px;
+	line-height: 1.7;
+}
